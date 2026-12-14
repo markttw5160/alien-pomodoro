@@ -1,0 +1,21 @@
+name: unzip-assets
+on:
+  workflow_dispatch:
+  push:
+    paths: ['alien-pomodoro-binary-assets.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on:
+  workflow_dispatch: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o alien-pomodoro-binary-assets.zip
+          rm alien-pomodoro-binary-assets.zip .github/workflows/unzip-assets.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add binary assets"
+          git push
