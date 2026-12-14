@@ -1,0 +1,350 @@
+# 界面文字。每行 key<TAB>文字；{名字} 由 ctx.i18n:t 的参数替换。
+keys.back	返回
+keys.ok	确定
+keys.left	左
+keys.right	右
+keys.up	上
+keys.down	下
+home.coins_label	今日金币
+home.phase.idle	准备好了就开始专注
+home.phase.focus	专注中
+home.phase.short	短休息
+home.phase.long	长休息
+home.start_focus	开始专注
+home.start_break	开始休息
+home.mode.focus	专注
+home.mode.break	休息
+home.no_pet	无
+home.pause	暂停
+home.resume	继续
+home.store	卡包商店
+home.album	图鉴
+home.settings	设置
+home.home	主页
+home.brand	神也学习
+home.back	返回
+home.reset	重置
+home.quit	退出
+home.reset_title	重置倒计时？
+home.reset_body	当前计时会清空，回到空闲状态。
+home.reset_ok	确认重置
+home.reset_cancel	取消
+home.reset_done	已重置
+home.today	今日 {n}/{g} 个
+app.series	异星标本图鉴
+pet.stage.adult1	幼体
+pet.stage.adult2	成体
+pet.stage.adult3	完全体
+habit.r01	罐腹翁今日存了 {n} 颗石子
+habit.sr10	尾巴亮到 {n}/{t} 节
+habit.ssr01	今日摔了 {n} 次
+habit.ssr01.sleep	摔满七次，躺下睡了
+habit.r44	钟摆生等着七点
+habit.r44.ring	七点到了，敲一下
+habit.sr02.open	伞耳狸把耳朵撑开了
+habit.sr02.closed	伞耳狸收着耳朵
+home.reward	完成这次专注 +1 金币，去抽卡
+home.reward.active	专注中 · 完成 +1 金币，去抽卡
+home.reward.n	完成这次专注 +{n} 金币，去抽卡
+home.reward.active_n	专注中 · 完成 +{n} 金币，去抽卡
+skin.tomato	番茄钟
+skin.glass	玻璃罐
+skin.clay	陶罐
+skin.night	夜罐
+skin.snow	雪罐
+skin.price	{n} 金币
+skin.using	使用中
+skin.tap_use	切换
+skin.bought	已买下并换上
+skin.switched	已切换
+skin.no_coins	金币不够
+skin.confirm.title	购买罐子皮肤？
+skin.confirm.body	{name} · {n} 金币，确认购买？
+skin.confirm.ok	确认
+skin.confirm.cancel	取消
+settings.skins	罐子皮肤
+settings.skin_balance	余额 {n}
+pack.p1.name	普通卡包
+pack.p1.max	最高 NBR
+pack.p2.name	进阶卡包
+pack.p2.max	最高 NBR
+pack.p3.name	秘藏卡包
+pack.p3.max	最高 NBR
+pack.p4.name	圣诞限定
+pack.p4.max	圣诞全等级
+store.title	卡包商店
+store.buckets	共 {n} 个卡桶
+store.pity	再抽 {n} 次必出 {r}
+store.pity_ready	下一抽必出 {r}
+store.price	{n} 金币
+store.odds_label	本包概率
+store.price_1	单抽 {n} 金币
+store.price_10	十连 {n} 金币
+store.no_coins	金币不够
+store.one	单抽 {n} 金币
+store.ten	十连 {n} 金币
+store.hint.touch	点卡片选中，再点下方单抽或十连
+store.hint.keys	上下键选卡包 · OK 单抽 · 返回键回主页
+lock.today_pomos	今日 {n} 个番茄
+result.hint.touch	点左右翻看，中间回商店
+result.progress	第 {i} / {n} 张
+result.best	本次最高 {r}
+result.again	再抽一次
+result.again_price	再抽一次 {n} 金币
+result.ten_price	十连 {n} 金币
+result.ten_short	十连抽
+result.hint.keys	上下键翻看 · 返回键回商店
+result.empty	这一包是空的
+result.new	新
+result.prev	上一张
+result.next	下一张
+result.back_store	回商店
+album.title	异星标本图鉴
+album.main	主图鉴
+album.xmas	圣诞限定
+album.next	再集 {n} 张可领：{label}
+album.count	已集 {n} / {total}
+album.hint.touch	点一格看详情
+album.filter.all	全部
+album.filter.R	R
+album.filter.SR	SR
+album.filter.SSR	SSR
+album.filter.NBR	NBR
+album.filter.xmas	圣诞
+album.filter.wish	许愿
+album.filter.empty	这一栏还没收到卡
+album.filter.unowned	未得
+album.hint.keys	方向键选 · OK 看详情 · 返回键回主页
+album.shards	碎片：{n}
+album.wish.mark	心愿
+shard.title	碎片兑换
+shard.owned	碎片：{n}
+shard.hint	选一张未拥有的卡用碎片兑换
+shard.cost	需要 {n} 片
+shard.to_coins	换成金币
+shard.coins_gain	+{n} 金币
+shard.no_shards	碎片不够
+shard.owned_card	已经拥有一张了
+shard.done	已兑换：{name}
+shard.coins_done	碎片换到 {n} 金币
+shard.exchange	兑换
+shard.tab_exchange	碎片换卡
+shard.tab_fuse	卡片融合
+shard.fuse_hint	选一张持有 3 张以上的卡，融成一张随机高一级
+shard.fuse_title	融合
+shard.fuse_need	需要 3 张（当前 {n} 张）
+shard.fuse_done	融合得到：{name}
+shard.fuse_few	这张不足 3 张
+shard.fuse_none	没有可融合的卡
+shard.fuse_top	NBR 不能再融合
+wish.set_title	设为许愿卡
+wish.set_done	已设为许愿卡
+wish.hint	每次抽到该等级时，50% 概率直接出它
+wish.current	当前许愿卡：{name}
+wish.none	还没有许愿卡
+wish.need_unowned	只能选还没拥有的卡来许愿
+wish.hit	许愿命中
+store.shard_entry	碎片兑换
+store.shard_entry_long	碎片兑换 · 现有 {n} 片
+pity.sr	再抽 {n} 次必出 SR
+pity.ssr	再抽 {n} 次必出 SSR
+pity.sr_ready	下一抽必出 SR
+pity.ssr_ready	下一抽必出 SSR
+result.shards	重复 +{n} 碎片
+detail.title	卡片详情
+detail.wish.on	这只就是许愿卡
+detail.wish.set	设为许愿卡
+detail.wish_done	已设为许愿卡，抽卡时更容易遇到
+detail.wish_need_unowned	只能许愿还没拥有的卡
+detail.pet.on	这只就是桌宠
+detail.pet.set	设为桌宠
+detail.pet_done	已设为桌宠
+detail.pet_locked	还没抽到这张，不能设为桌宠
+detail.empty	没有这张卡
+settings.title	计时设置
+settings.tab_timer	计时
+settings.tab_pref	偏好
+settings.back	保存
+settings.save	保存
+settings.focus	专注分钟
+settings.short	短休息分钟
+settings.long	长休息分钟
+settings.every	长休息间隔
+settings.goal	每日目标
+settings.rate	金币倍率
+settings.anim	主页动画
+settings.watermark_on	显示水印
+settings.stats	数据统计
+settings.stat_total	总专注次数
+settings.stat_streak	当前连击
+settings.stat_today	今日专注
+settings.dev	开发者模式
+settings.dev_hint	需要密码，进入后金币无限
+settings.watermark	皓天科技
+settings.foot	改完点「保存」生效
+
+dev.title	开发者模式
+dev.panel_status	金币无限 · 开发者专属功能已开启
+dev.unlock_all	解锁所有图鉴
+dev.unlock_main	解锁全部主图鉴
+dev.unlock_xmas	解锁全部圣诞图鉴
+dev.reset_album	重置所有图鉴（保留桌宠）
+dev.add_coins	金币 +1000
+dev.clear_pity	清空保底计数
+dev.reset_today	重置今日进度
+dev.factory	恢复出厂（清空全部）
+dev.exit	退出开发者模式
+dev.done_unlock	已解锁：{label}
+dev.done_reset	已重置图鉴
+dev.done_add	金币 +1000
+dev.done_pity	保底计数已清空
+dev.done_today	今日进度已重置
+dev.done_factory	已恢复出厂设置
+dev.factory.title	确认恢复出厂？
+dev.factory.body1	会清空全部存档：卡片、金币、
+dev.factory.body2	打卡记录与全部进度
+dev.done_exit	已退出开发者模式
+dev.back	返回
+bonus.25	金币 +10
+bonus.50	金币 +25
+bonus.75	金币 +40
+bonus.100	金币 +80
+bonus.got	图鉴里程碑达成：{label}
+lock.focus	专注中 · 还剩 {n} 分
+lock.rest	休息中 · 还剩 {n} 分
+lock.focus_paused	专注已暂停 · 还剩 {n} 分
+lock.rest_paused	休息已暂停 · 还剩 {n} 分
+lock.idle	番茄钟 · 点开开始专注
+lock.today	今日 {n} 个番茄 · {c} 金币
+lock.date	{month_name}月{day}日 {weekday}
+weekday.0	星期日
+weekday.1	星期一
+weekday.2	星期二
+weekday.3	星期三
+weekday.4	星期四
+weekday.5	星期五
+weekday.6	星期六
+month.1	1
+month.2	2
+month.3	3
+month.4	4
+month.5	5
+month.6	6
+month.7	7
+month.8	8
+month.9	9
+month.10	10
+month.11	11
+month.12	12
+check.days	连续 {n}/{g} 天
+check.claim	领取 {n} 金币
+check.claimed	打卡满 {g} 天，收到 {n} 金币
+task.title	本周任务
+task.focus10	本周专注满 10 次
+task.pull5	本周抽卡 5 次
+task.new3	本周集齐 3 张新卡
+task.claim	领取 +{n}
+task.claimed	已领到 {n} 金币
+task.claimed_short	已领取
+task.not_ready	还没完成，继续加油
+ach.title	成就
+ach.entry	成就
+ach.tab.checkin	打卡
+ach.tab.task	周任务
+ach.tab.mile	里程碑
+ach.tab.group	主题组
+ach.checkin	连续专注 7 天
+ach.coins	+{n} 金币
+ach.coins_ok	领取成功：+{n} 金币
+ach.pack	免费{n}卡包
+ach.pack_ok	领取成功：免费卡包 {n}
+ach.claimed	已领取
+ach.not_ready	还没达成
+ach.confirm.title	领取这份奖励？
+ach.confirm.body	{label} · {reward}
+ach.confirm.cancel	取消
+ach.hint.keys	上下选，到头切页签 · OK 领取 · 返回键关闭
+ach.hint.touch	点页签切换，点一行领取；点右上角关闭
+ach.checkin_rule	满 7 天领 3 金币或 1 个普通卡包
+ach.checkin_recent	最近四周
+ach.stat_streak	连续天数
+ach.stat_days	累计打卡
+ach.stat_focus	总专注次数
+ach.week_progress	本周进度
+ach.week_ready	可领取
+ach.week_done	已领取
+ach.week_todo	进行中
+ach.week_rule	每周一刷新；完成即可点行领取，不会自动发放
+ach.mile_overall	总收集进度
+ach.mile_claim	已领 {n}/{m}
+ach.mile_badges	等级徽章
+ach.group_members	各组收集进度
+ach.group_rule	每格是一只：实心=已拥有，空心=还没收到
+mile.c30	集齐 30 张
+mile.c60	集齐 60 张
+mile.c100	集齐 100 张
+mile.c130	集齐 130 张
+mile.c170	集齐 170 张
+mile.r60	集齐全部 R 60 张 · R 收藏家
+mile.sr40	集齐全部 SR 40 张
+mile.ssr20	集齐全部 SSR 20 张
+mile.nbr10	集齐全部 NBR 10 张
+group.clock	钟表组
+group.lamp	灯组
+group.desk	案头组
+group.kitchen	厨房组
+detail.form	形态：{v}
+detail.habit	习性：{v}
+chap.desk	第一章 案头小物
+chap.organ	第二章 器官造反
+chap.logic	第三章 逻辑崩坏
+chap.concept	第四章 概念成神
+chap.xmas	圣诞限定
+cab.title	标本柜
+cab.entry	标本柜
+cab.empty	还没有凑齐的组：同一组的生物都收齐了才会摆进柜子。
+cab.clock	它们每天准时报时，时间全是错的。
+cab.lamp	一排灯站在一起，谁也不肯先灭。
+cab.desk	案头开会时，谁都不肯先动笔。
+cab.kitchen	锅碗瓢盆凑齐了，就是没人会做饭。
+cab.hint.keys	上下选择 · OK 返回图鉴
+cab.hint.touch	点一下返回图鉴
+cab.not_ready	还没凑齐
+limit.nbr03	周一翁只在周一出没
+limit.more	 等 {n} 种
+limit.nbr01	失袜神只在单数日出没
+limit.nbr05	三更生只在凌晨 3 点出没
+limit.xnbr01	平安夜只在 12 月 24 日出没
+result.revealing	正在翻开 {i}/{n}
+result.new_short	NEW
+lock.specimen	今日标本
+lock.no_specimen	还没有标本，去专注吧
+weekday.7	周日
+back	返回
+down	下
+up	上
+left	左
+right	右
+ok	确定
+keys.	按键
+month.	日期
+weekday.	日期
+app.loading	正在加载中…
+intro.title	欢迎来到异星标本图鉴
+intro.sub	专注一次，孵化一只异星标本
+intro.item1.title	默认就是番茄钟
+intro.item1.body	罐子默认选番茄钟，免费。表盘上的指针跟着倒计时转，走完一圈就是一个番茄钟。
+intro.item2.title	倒计时在下面
+intro.item2.body	番茄钟正下方的框里是数字时间，分:秒，随时看还剩多久。
+intro.item3.title	专注攒金币
+intro.item3.body	每完成一次专注得金币，去卡包商店抽卡，抽到的标本养在罐子里。
+intro.item4.title	想换罐子
+intro.item4.body	设置 → 偏好里可以换罐子皮肤，玻璃罐、陶罐、夜罐、雪罐都有营养液。
+settings.feedback	反馈
+settings.feedback_hint	扫码加企业微信，问题直接说
+intro.ok	开始使用
+album.search_ph	按名字或编号搜卡
+album.search_hit	找到 {n} 张
+feedback.title	反馈
+feedback.hint	扫码加企业微信，问题直接说
+feedback.reward	意见被采纳，有小奖励

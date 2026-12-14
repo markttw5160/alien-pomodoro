@@ -1,0 +1,350 @@
+# UI text. key<TAB>text; {name} is filled from t params.
+keys.back	Back
+keys.ok	OK
+keys.left	Left
+keys.right	Right
+keys.up	UP
+keys.down	DOWN
+home.coins_label	Today's coins
+home.phase.idle	Ready when you are
+home.phase.focus	Focusing
+home.phase.short	Short break
+home.phase.long	Long break
+home.start_focus	Start focus
+home.start_break	Start break
+home.mode.focus	Focus
+home.mode.break	Break
+home.no_pet	None
+home.pause	Pause
+home.resume	Resume
+home.store	Shop
+home.album	Album
+home.settings	Settings
+home.home	Home
+home.brand	ShenYe Study
+home.back	Back
+home.reset	Reset
+home.quit	Quit
+home.reset_title	Reset timer?
+home.reset_body	The current timer will clear and return to idle.
+home.reset_ok	Reset
+home.reset_cancel	Cancel
+home.reset_done	Reset done
+home.today	{n}/{g} today
+app.series	Alien Specimen Atlas
+pet.stage.adult1	Hatchling
+pet.stage.adult2	Grown
+pet.stage.adult3	Perfect
+habit.r01	Pebbles stored today: {n}
+habit.sr10	Tail lit {n}/{t} segments
+habit.ssr01	Fell {n} times today
+habit.ssr01.sleep	Fell seven times, lying down asleep
+habit.r44	Pendulum keeps waiting for seven
+habit.r44.ring	Seven o'clock: one chime
+habit.sr02.open	Umbrella ear opened wide
+habit.sr02.closed	Umbrella ear folded
+home.reward	Finish focus +1 coin, draw a card
+home.reward.active	Focusing · finish +1 coin, draw a card
+home.reward.n	Finish focus +{n} coins, draw a card
+home.reward.active_n	Focusing · finish +{n} coins, draw a card
+skin.tomato	Tomato clock
+skin.glass	Glass
+skin.clay	Clay
+skin.night	Night
+skin.snow	Snow
+skin.price	{n} coins
+skin.using	In use
+skin.tap_use	Switch
+skin.bought	Bought and equipped
+skin.switched	Switched
+skin.no_coins	Not enough coins
+skin.confirm.title	Buy this jar skin?
+skin.confirm.body	{name} · {n} coins. Confirm?
+skin.confirm.ok	Buy
+skin.confirm.cancel	Cancel
+settings.skins	Jar skin
+settings.skin_balance	Balance {n}
+pack.p1.name	Basic Pack
+pack.p1.max	Up to NBR
+pack.p2.name	Advanced Pack
+pack.p2.max	Up to NBR
+pack.p3.name	Relic Pack
+pack.p3.max	Up to NBR
+pack.p4.name	Xmas Limited
+pack.p4.max	All rarities
+store.title	Pack Shop
+store.buckets	{n} buckets
+store.pity	{n} more for {r}
+store.pity_ready	Next is {r}
+store.price	{n} coins
+store.price_1	Single {n}
+store.price_10	Ten {n}
+store.odds_label	Odds
+store.no_coins	Not enough coins
+store.one	One pull · {n} coins
+store.ten	Ten pulls · {n} coins
+store.hint.touch	Tap a pack, then draw
+store.hint.keys	Keys to pick · OK to draw
+result.hint.touch	Tap sides to flip
+result.progress	{i} / {n}
+result.best	Best {r}
+result.again	Draw again
+result.again_price	Draw again {n}
+result.ten_price	Ten {n} coins
+result.ten_short	Draw ten
+result.hint.keys	Keys to flip · Back to shop
+result.empty	This pack is empty
+result.new	NEW
+result.prev	Prev
+result.next	Next
+result.back_store	Back to shop
+album.title	Specimen Album
+album.main	Main set
+album.xmas	Xmas set
+album.next	{n} more for: {label}
+album.count	{n} / {total}
+album.hint.touch	Tap a card for details
+album.filter.all	All
+album.filter.R	R
+album.filter.SR	SR
+album.filter.SSR	SSR
+album.filter.NBR	NBR
+album.filter.xmas	Xmas
+album.filter.wish	Wish
+album.filter.empty	No cards in this filter yet
+album.filter.unowned	Unowned
+album.hint.keys	Keys to pick · OK details
+album.shards	Shards: {n}
+album.wish.mark	Wish
+shard.title	Shard Exchange
+shard.owned	Shards: {n}
+shard.hint	Pick an unowned card to exchange
+shard.cost	{n} shards
+shard.to_coins	To coins
+shard.coins_gain	+{n} coins
+shard.no_shards	Not enough shards
+shard.owned_card	Already own one
+shard.done	Exchanged: {name}
+shard.coins_done	{n} coins from shards
+shard.exchange	Exchange
+shard.tab_exchange	Shards → card
+shard.tab_fuse	Fusion
+shard.fuse_hint	Pick a card with 3+ copies to fuse into a random higher tier
+shard.fuse_title	Fuse
+shard.fuse_need	Need 3 copies (have {n})
+shard.fuse_done	Fused: {name}
+shard.fuse_few	Not enough copies
+shard.fuse_none	Nothing to fuse
+shard.fuse_top	NBR cannot fuse
+wish.set_title	Set as wish card
+wish.set_done	Wish card set
+wish.hint	When that tier appears, 50% chance to get it
+wish.current	Wish card: {name}
+wish.none	No wish yet
+wish.need_unowned	Set wish on an unowned card
+wish.hit	Wish hit!
+store.shard_entry	Shard Exchange
+store.shard_entry_long	Shard Exchange · {n} shards
+pity.sr	{n} more for SR
+pity.ssr	{n} more for SSR
+pity.sr_ready	Next is SR
+pity.ssr_ready	Next is SSR
+result.shards	Duplicated +{n} shards
+detail.title	Card Detail
+detail.wish.on	This is the wish card
+detail.wish.set	Set as wish card
+detail.wish_done	Set as wish card — easier to draw
+detail.wish_need_unowned	Set wish on an unowned card
+detail.pet.on	This is the pet
+detail.pet.set	Set as pet
+detail.pet_done	Set successfully
+detail.pet_locked	Not collected yet
+detail.empty	No such card
+settings.title	Timer Settings
+settings.tab_timer	Timer
+settings.tab_pref	Prefs
+settings.back	Save
+settings.save	Save
+settings.focus	Focus (min)
+settings.short	Short break (min)
+settings.long	Long break (min)
+settings.every	Long break after
+settings.goal	Daily goal
+settings.rate	Coin rate
+settings.anim	Home animation
+settings.watermark_on	Show watermark
+settings.stats	Stats
+settings.stat_total	Total focus
+settings.stat_streak	Current streak
+settings.stat_today	Today focus
+settings.dev	Developer Mode
+settings.dev_hint	Password required · infinite coins
+settings.watermark	Haotian Tech
+settings.foot	Tap Save to apply
+
+dev.title	Developer Mode
+dev.panel_status	Infinite coins · dev tools enabled
+dev.unlock_all	Unlock all cards
+dev.unlock_main	Unlock all main cards
+dev.unlock_xmas	Unlock all Xmas cards
+dev.reset_album	Reset all cards (keep pet)
+dev.add_coins	Coins +1000
+dev.clear_pity	Clear pity counters
+dev.reset_today	Reset today progress
+dev.factory	Factory reset (wipe all)
+dev.exit	Exit Developer Mode
+dev.done_unlock	Unlocked: {label}
+dev.done_reset	Album reset
+dev.done_add	Coins +1000
+dev.done_pity	Pity counters cleared
+dev.done_today	Today progress reset
+dev.done_factory	Factory reset done
+dev.factory.title	Factory reset?
+dev.factory.body1	This wipes your whole save: cards, coins,
+dev.factory.body2	check-in records and all progress
+dev.done_exit	Exited Developer Mode
+dev.back	Back
+bonus.25	+10 coins
+bonus.50	+25 coins
+bonus.75	+40 coins
+bonus.100	+80 coins
+bonus.got	Album milestone: {label}
+lock.focus	Focus · {n} min left
+lock.rest	Break · {n} min left
+lock.focus_paused	Focus paused · {n} min left
+lock.rest_paused	Break paused · {n} min left
+lock.idle	Focus Timer · tap to start
+lock.today_pomos	{n} pomos today
+lock.goal	Goal {n}/{g}
+lock.date	{weekday}, {month_name} {day}
+weekday.0	Sunday
+weekday.1	Monday
+weekday.2	Tuesday
+weekday.3	Wednesday
+weekday.4	Thursday
+weekday.5	Friday
+weekday.6	Saturday
+month.1	January
+month.2	February
+month.3	March
+month.4	April
+month.5	May
+month.6	June
+month.7	July
+month.8	August
+month.9	September
+month.10	October
+month.11	November
+month.12	December
+check.days	Streak {n}/{g} days
+check.claim	Claim {n} coins
+check.claimed	{g}-day streak! +{n} coins
+task.title	This week's quests
+task.focus10	Focus 10 times this week
+task.pull5	Draw 5 cards this week
+task.new3	Collect 3 new cards this week
+task.claim	Claim +{n}
+task.claimed	Received {n} coins
+task.claimed_short	Claimed
+task.not_ready	Not finished yet, keep going
+ach.title	Achievements
+ach.entry	Achievements
+ach.tab.checkin	Streak
+ach.tab.task	Quests
+ach.tab.mile	Milestones
+ach.tab.group	Themes
+ach.checkin	Focus 7 days in a row
+ach.coins	+{n} coins
+ach.coins_ok	Claimed +{n} coins
+ach.pack	Free pack {n}
+ach.pack_ok	Claimed a free pack {n}
+ach.claimed	Claimed
+ach.not_ready	Not reached yet
+ach.confirm.title	Claim this reward?
+ach.confirm.body	{label} · {reward}
+ach.confirm.cancel	Cancel
+ach.hint.keys	Up/down select, keep going to switch tabs · OK claim · Back close
+ach.hint.touch	Tap a tab, tap a row to claim, tap the X to close
+ach.checkin_rule	Fill 7 days for 3 coins or 1 normal pack
+ach.checkin_recent	Last four weeks
+ach.stat_streak	Streak
+ach.stat_days	Total days
+ach.stat_focus	Sessions
+ach.week_progress	This week
+ach.week_ready	Ready
+ach.week_done	Claimed
+ach.week_todo	In progress
+ach.week_rule	Resets every Monday; tap a row to claim
+ach.mile_overall	Collection
+ach.mile_claim	Claimed {n}/{m}
+ach.mile_badges	Rank badges
+ach.group_members	Group progress
+ach.group_rule	One square per card: filled = owned, hollow = missing
+mile.c30	Collect 30 cards
+mile.c60	Collect 60 cards
+mile.c100	Collect 100 cards
+mile.c130	Collect 130 cards
+mile.c170	Collect 170 cards
+mile.r60	All 60 R cards · R Collector
+mile.sr40	All 40 SR cards
+mile.ssr20	All 20 SSR cards
+mile.nbr10	All 10 NBR cards
+group.clock	Clock set
+group.lamp	Lamp set
+group.desk	Desk set
+group.kitchen	Kitchen set
+detail.form	Form: {v}
+detail.habit	Habit: {v}
+chap.desk	Ch.1 Desk Oddments
+chap.organ	Ch.2 Organ Revolt
+chap.logic	Ch.3 Logic Collapse
+chap.concept	Ch.4 Concepts Ascend
+chap.xmas	Christmas Limited
+cab.title	Specimen Cabinet
+cab.entry	Cabinet
+cab.empty	No complete set yet. A group appears once every member is collected.
+cab.clock	They chime on time every day. The time is always wrong.
+cab.lamp	A row of lamps, and none will go out first.
+cab.desk	At the desk meeting, nobody will write first.
+cab.kitchen	Pots and bowls all here — nobody can cook.
+cab.hint.keys	Up/down to select · OK back
+cab.hint.touch	Tap to go back
+cab.not_ready	Not enough yet
+limit.nbr03	Monday Weng only appears on Mondays
+limit.more	 and {n} more
+limit.nbr01	Sock Spirit only appears on odd days
+limit.nbr05	Third Watch only appears at 3 AM
+limit.xnbr01	Christmas Eve only appears on Dec 24
+result.revealing	Revealing {i}/{n}
+result.new_short	NEW
+lock.specimen	Today's Specimen
+lock.no_specimen	No specimen yet, go focus
+weekday.7	Sun
+back	Back
+down	Down
+up	Up
+left	Left
+right	Right
+ok	OK
+keys.	Key
+month.	Date
+weekday.	Date
+app.loading	Loading…
+intro.title	Welcome to Alien Specimen Atlas
+intro.sub	One focus session hatches one specimen
+intro.item1.title	Tomato clock by default
+intro.item1.body	The default jar is the tomato clock, free. Its hand turns with the countdown; one full turn is one pomodoro.
+intro.item2.title	Digits below the dial
+intro.item2.body	The box right under the tomato clock shows the remaining time as min:sec.
+intro.item3.title	Focus to earn coins
+intro.item3.body	Each finished session pays coins. Draw cards in the shop and keep specimens in the jar.
+intro.item4.title	Changing the jar
+intro.item4.body	Settings > Prefs swaps the jar skin: glass, clay, night and snow jars all show nutrient liquid.
+settings.feedback	Feedback
+settings.feedback_hint	Scan to reach us on WeCom
+intro.ok	Get started
+album.search_ph	Search by name or ID
+album.search_hit	{n} found
+feedback.title	Feedback
+feedback.hint	Scan to reach us on WeCom
+feedback.reward	Adopted feedback earns a small reward

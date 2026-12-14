@@ -1,0 +1,42 @@
+{
+  "app_id": "focus.gacha-21fff1bd",
+  "display_name": "异星番茄钟",
+  "display_names": {
+    "zh": "异星番茄钟",
+    "en": "Alien Pomodoro"
+  },
+  "version": "1.0.58",
+  "api": "2.33",
+  "entry": "index.lua",
+  "display": {
+    "orientation": "portrait"
+  },
+  "preload_assets": [
+    "pack_p1",
+    "pack_p2",
+    "pack_p3",
+    "pack_p4",
+    "egg4_whole",
+    "egg4_cracked",
+    "tomato_clock",
+    "icon_s"
+  ],
+  "author": "Mark",
+  "description": "番茄钟 + 抽卡图鉴：专注一次抽一张卡，金币开卡包，收集 170 张异星标本",
+  "app_icon_s": "icon_s",
+  "app_icon_l": "icon_l",
+  "data_files": [
+    {
+      "name": "cards.tsv",
+      "format": "tsv",
+      "max_bytes": 65536
+    }
+  ],
+  "lockscreen": {
+    "entry": "lockscreen.lua",
+    "interval_sec": 60
+  },
+  "requires": [
+    "ui"
+  ]
+}
